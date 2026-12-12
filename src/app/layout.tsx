@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "خرید آنلاین موبایل، لپ‌تاپ، هدفون، ساعت هوشمند و لوازم جانبی با بهترین قیمت.",
   // Demo store for AvalAgent's tutorials and demo agent: never in search results
   // (avalagent#2038). robots.txt still allows crawl so Google can see this tag;
-  // the sitemap stays because the catalogue is read from it.
+  // the sitemap stays (the catalogue itself is read from /api/products).
   robots: { index: false, follow: false },
 };
 
